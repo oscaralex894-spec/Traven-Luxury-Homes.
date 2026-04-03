@@ -1,0 +1,7 @@
+{
+  "name": "Traven Luxury Homes",
+  "description": "A high-converting luxury bed & breakfast website for Traven Luxury Homes in Ruiru, featuring immersive visuals and seamless booking integration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
